@@ -1,0 +1,801 @@
+2025-11-02T15:55:17.070+05:30  INFO 11232 --- [transaction-api] [main] c.b.t.TransactionApplicationTests        : Starting TransactionApplicationTests using Java 21.0.8 with PID 11232 (started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T15:55:17.076+05:30  INFO 11232 --- [transaction-api] [main] c.b.t.TransactionApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T15:55:19.168+05:30  INFO 11232 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T15:55:19.352+05:30  INFO 11232 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 122 ms. Found 0 JPA repository interfaces.
+2025-11-02T15:55:22.161+05:30  INFO 11232 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T15:55:22.589+05:30  INFO 11232 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T15:55:22.680+05:30  INFO 11232 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T15:55:23.588+05:30  INFO 11232 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T15:55:23.649+05:30  INFO 11232 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T15:55:24.965+05:30  INFO 11232 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ef2cbe6
+2025-11-02T15:55:24.968+05:30  INFO 11232 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T15:55:25.177+05:30  WARN 11232 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T15:55:25.253+05:30  INFO 11232 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T15:55:26.218+05:30  INFO 11232 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T15:55:26.244+05:30  INFO 11232 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T15:55:26.662+05:30  INFO 11232 --- [transaction-api] [main] c.b.t.TransactionApplicationTests        : Started TransactionApplicationTests in 10.815 seconds (process running for 14.109)
+2025-11-02T15:55:28.259+05:30  INFO 11232 --- [transaction-api] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T15:55:28.264+05:30  INFO 11232 --- [transaction-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T15:55:28.294+05:30  INFO 11232 --- [transaction-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T15:55:38.862+05:30  INFO 9816 --- [transaction-api] [restartedMain] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 9816 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T15:55:38.866+05:30  INFO 9816 --- [transaction-api] [restartedMain] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T15:55:38.962+05:30  INFO 9816 --- [transaction-api] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-02T15:55:39.759+05:30  INFO 9816 --- [transaction-api] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T15:55:39.806+05:30  INFO 9816 --- [transaction-api] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JPA repository interfaces.
+2025-11-02T15:55:40.443+05:30  INFO 9816 --- [transaction-api] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T15:55:40.519+05:30  INFO 9816 --- [transaction-api] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T15:55:40.582+05:30  INFO 9816 --- [transaction-api] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T15:55:41.138+05:30  INFO 9816 --- [transaction-api] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T15:55:41.184+05:30  INFO 9816 --- [transaction-api] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T15:55:42.092+05:30  INFO 9816 --- [transaction-api] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a637e
+2025-11-02T15:55:42.097+05:30  INFO 9816 --- [transaction-api] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T15:55:42.236+05:30  WARN 9816 --- [transaction-api] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T15:55:42.264+05:30  INFO 9816 --- [transaction-api] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T15:55:42.900+05:30  INFO 9816 --- [transaction-api] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T15:55:42.910+05:30  INFO 9816 --- [transaction-api] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T15:55:43.171+05:30  INFO 9816 --- [transaction-api] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-02T15:55:43.246+05:30  INFO 9816 --- [transaction-api] [restartedMain] c.b.transaction.TransactionApplication   : Started TransactionApplication in 5.69 seconds (process running for 7.498)
+2025-11-02T15:55:43.273+05:30  INFO 9816 --- [transaction-api] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T15:55:43.280+05:30  INFO 9816 --- [transaction-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T15:55:43.298+05:30  INFO 9816 --- [transaction-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T17:06:41.174+05:30  INFO 21216 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 21216 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T17:06:41.182+05:30  INFO 21216 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T17:06:43.039+05:30  INFO 21216 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T17:06:43.398+05:30  INFO 21216 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 338 ms. Found 1 JPA repository interface.
+2025-11-02T17:06:43.937+05:30  INFO 21216 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T17:06:43.939+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T17:06:43.941+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:06:43.941+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:06:43.943+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:06:43.944+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T17:06:43.945+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T17:06:43.945+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:06:43.946+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:06:44.481+05:30  INFO 21216 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T17:06:44.524+05:30  INFO 21216 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T17:06:44.525+05:30  INFO 21216 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T17:06:44.652+05:30  INFO 21216 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T17:06:44.653+05:30  INFO 21216 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3260 ms
+2025-11-02T17:06:44.793+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T17:06:44.810+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T17:06:44.814+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T17:06:45.046+05:30  INFO 21216 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T17:06:45.146+05:30  INFO 21216 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T17:06:45.199+05:30  INFO 21216 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T17:06:45.725+05:30  INFO 21216 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T17:06:45.786+05:30  INFO 21216 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T17:06:46.592+05:30  INFO 21216 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e0163cb
+2025-11-02T17:06:46.596+05:30  INFO 21216 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T17:06:46.711+05:30  WARN 21216 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T17:06:46.757+05:30  INFO 21216 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T17:06:48.479+05:30  INFO 21216 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T17:06:48.605+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column failed_reason varchar(255)
+2025-11-02T17:06:48.784+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column from_account_holder varchar(255) not null
+2025-11-02T17:06:48.886+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column from_ifsc_code varchar(10) not null
+2025-11-02T17:06:48.990+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction modify column message varchar(50)
+2025-11-02T17:06:49.103+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column payment_status varchar(20)
+2025-11-02T17:06:49.277+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column to_account_holder varchar(100)
+2025-11-02T17:06:49.449+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add column to_ifsc_code varchar(10) not null
+2025-11-02T17:06:49.618+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction modify column transaction_id varchar(20) not null
+2025-11-02T17:06:49.918+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : create table transaction_seq (next_val bigint) engine=InnoDB
+2025-11-02T17:06:49.967+05:30 DEBUG 21216 --- [transaction-api] [main] org.hibernate.SQL                        : insert into transaction_seq values ( 1 )
+2025-11-02T17:06:49.990+05:30  INFO 21216 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T17:06:51.339+05:30  WARN 21216 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T17:06:51.996+05:30  INFO 21216 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T17:06:51.999+05:30  INFO 21216 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T17:06:52.000+05:30  INFO 21216 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T17:06:52.001+05:30  INFO 21216 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T17:06:52.001+05:30  INFO 21216 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T17:06:52.002+05:30  INFO 21216 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T17:06:52.002+05:30  INFO 21216 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T17:06:52.002+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T17:06:52.003+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:06:52.004+05:30  INFO 21216 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T17:06:52.025+05:30  INFO 21216 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 12.453 seconds (process running for 14.66)
+2025-11-02T17:10:10.191+05:30  INFO 21216 --- [transaction-api] [http-nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T17:10:10.192+05:30  INFO 21216 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T17:10:10.196+05:30  INFO 21216 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-11-02T17:13:28.790+05:30  INFO 21216 --- [transaction-api] [RMI TCP Connection(17)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T17:13:28.795+05:30  INFO 21216 --- [transaction-api] [RMI TCP Connection(17)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T17:13:28.815+05:30  INFO 21216 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T17:13:30.918+05:30  INFO 21216 --- [transaction-api] [RMI TCP Connection(17)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T17:13:30.925+05:30  INFO 21216 --- [transaction-api] [RMI TCP Connection(17)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T17:13:30.956+05:30  INFO 21216 --- [transaction-api] [RMI TCP Connection(17)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T17:37:01.547+05:30  INFO 8700 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 8700 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T17:37:01.552+05:30  INFO 8700 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T17:37:03.703+05:30  INFO 8700 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T17:37:04.102+05:30  INFO 8700 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 359 ms. Found 1 JPA repository interface.
+2025-11-02T17:37:04.789+05:30  INFO 8700 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T17:37:04.791+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T17:37:04.794+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:37:04.795+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:37:04.797+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:37:04.798+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T17:37:04.798+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T17:37:04.799+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:37:04.799+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T17:37:05.371+05:30  INFO 8700 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T17:37:05.400+05:30  INFO 8700 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T17:37:05.401+05:30  INFO 8700 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T17:37:05.532+05:30  INFO 8700 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T17:37:05.533+05:30  INFO 8700 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3874 ms
+2025-11-02T17:37:05.688+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T17:37:05.704+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T17:37:05.709+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T17:37:05.935+05:30  INFO 8700 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T17:37:06.066+05:30  INFO 8700 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T17:37:06.145+05:30  INFO 8700 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T17:37:06.966+05:30  INFO 8700 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T17:37:07.033+05:30  INFO 8700 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T17:37:07.815+05:30  INFO 8700 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@49f2646
+2025-11-02T17:37:07.819+05:30  INFO 8700 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T17:37:07.940+05:30  WARN 8700 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T17:37:07.986+05:30  INFO 8700 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T17:37:09.917+05:30  INFO 8700 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T17:37:10.023+05:30  INFO 8700 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T17:37:11.231+05:30  WARN 8700 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T17:37:11.846+05:30  INFO 8700 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T17:37:11.850+05:30  INFO 8700 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T17:37:11.851+05:30  INFO 8700 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T17:37:11.852+05:30  INFO 8700 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T17:37:11.852+05:30  INFO 8700 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T17:37:11.852+05:30  INFO 8700 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T17:37:11.853+05:30  INFO 8700 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T17:37:11.853+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T17:37:11.853+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T17:37:11.854+05:30  INFO 8700 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T17:37:11.876+05:30  INFO 8700 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 11.502 seconds (process running for 13.562)
+2025-11-02T17:37:16.876+05:30  INFO 8700 --- [transaction-api] [http-nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T17:37:16.877+05:30  INFO 8700 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T17:37:16.879+05:30  INFO 8700 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-02T18:02:35.179+05:30  INFO 8700 --- [transaction-api] [RMI TCP Connection(34)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T18:02:35.185+05:30  INFO 8700 --- [transaction-api] [RMI TCP Connection(34)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T18:02:35.204+05:30  INFO 8700 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T18:02:37.329+05:30  INFO 8700 --- [transaction-api] [RMI TCP Connection(34)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:02:37.336+05:30  INFO 8700 --- [transaction-api] [RMI TCP Connection(34)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T18:02:37.361+05:30  INFO 8700 --- [transaction-api] [RMI TCP Connection(34)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T18:04:47.076+05:30  INFO 17192 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 17192 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T18:04:47.080+05:30  INFO 17192 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T18:04:48.828+05:30  INFO 17192 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T18:04:49.118+05:30  INFO 17192 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 270 ms. Found 1 JPA repository interface.
+2025-11-02T18:04:49.659+05:30  INFO 17192 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T18:04:49.661+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:04:49.663+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:04:49.664+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:04:49.666+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:04:49.667+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T18:04:49.667+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T18:04:49.667+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:04:49.668+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:04:50.184+05:30  INFO 17192 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T18:04:50.218+05:30  INFO 17192 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T18:04:50.220+05:30  INFO 17192 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T18:04:50.333+05:30  INFO 17192 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T18:04:50.334+05:30  INFO 17192 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3141 ms
+2025-11-02T18:04:50.459+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T18:04:50.476+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T18:04:50.481+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T18:04:50.731+05:30  INFO 17192 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T18:04:50.828+05:30  INFO 17192 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T18:04:50.899+05:30  INFO 17192 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T18:04:51.531+05:30  INFO 17192 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T18:04:51.592+05:30  INFO 17192 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T18:04:52.416+05:30  INFO 17192 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b00d59
+2025-11-02T18:04:52.422+05:30  INFO 17192 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T18:04:52.554+05:30  WARN 17192 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T18:04:52.604+05:30  INFO 17192 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T18:04:54.521+05:30  INFO 17192 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T18:04:54.617+05:30 DEBUG 17192 --- [transaction-api] [main] org.hibernate.SQL                        : create table transaction (id bigint not null, amount float(23) not null, failed_reason varchar(255), from_account_id varchar(12) not null, from_ifsc_code varchar(10) not null, message varchar(50), payment_status varchar(20), to_account_id varchar(12) not null, to_ifsc_code varchar(10) not null, transaction_id varchar(20) not null, primary key (id)) engine=InnoDB
+2025-11-02T18:04:54.661+05:30 DEBUG 17192 --- [transaction-api] [main] org.hibernate.SQL                        : create table transaction_seq (next_val bigint) engine=InnoDB
+2025-11-02T18:04:54.689+05:30 DEBUG 17192 --- [transaction-api] [main] org.hibernate.SQL                        : insert into transaction_seq values ( 1 )
+2025-11-02T18:04:54.700+05:30 DEBUG 17192 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction drop index UKnevcwmpu8hb3a1naph2fyvqyu
+2025-11-02T18:04:55.731+05:30 DEBUG 17192 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add constraint UKnevcwmpu8hb3a1naph2fyvqyu unique (transaction_id)
+2025-11-02T18:04:55.771+05:30  INFO 17192 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:04:57.050+05:30  WARN 17192 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T18:04:57.944+05:30  INFO 17192 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T18:04:57.950+05:30  INFO 17192 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T18:04:57.953+05:30  INFO 17192 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T18:04:57.954+05:30  INFO 17192 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T18:04:57.954+05:30  INFO 17192 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T18:04:57.955+05:30  INFO 17192 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T18:04:57.956+05:30  INFO 17192 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T18:04:57.956+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:04:57.957+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:04:57.959+05:30  INFO 17192 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T18:04:57.988+05:30  INFO 17192 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 12.389 seconds (process running for 14.756)
+2025-11-02T18:05:36.976+05:30  INFO 17192 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T18:05:36.976+05:30  INFO 17192 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T18:05:36.981+05:30  INFO 17192 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-11-02T18:19:27.047+05:30  INFO 17192 --- [transaction-api] [RMI TCP Connection(23)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T18:19:27.054+05:30  INFO 17192 --- [transaction-api] [RMI TCP Connection(23)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T18:19:27.074+05:30  INFO 17192 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T18:19:29.193+05:30  INFO 17192 --- [transaction-api] [RMI TCP Connection(23)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:19:29.200+05:30  INFO 17192 --- [transaction-api] [RMI TCP Connection(23)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T18:19:29.228+05:30  INFO 17192 --- [transaction-api] [RMI TCP Connection(23)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T18:19:37.480+05:30  INFO 5136 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 5136 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T18:19:37.485+05:30  INFO 5136 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T18:19:39.406+05:30  INFO 5136 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T18:19:39.720+05:30  INFO 5136 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 294 ms. Found 1 JPA repository interface.
+2025-11-02T18:19:40.262+05:30  INFO 5136 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T18:19:40.264+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:19:40.268+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:19:40.268+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:19:40.270+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:19:40.271+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T18:19:40.272+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T18:19:40.272+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:19:40.272+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:19:40.823+05:30  INFO 5136 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T18:19:40.853+05:30  INFO 5136 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T18:19:40.854+05:30  INFO 5136 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T18:19:40.995+05:30  INFO 5136 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T18:19:40.997+05:30  INFO 5136 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3387 ms
+2025-11-02T18:19:41.138+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T18:19:41.156+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T18:19:41.161+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T18:19:41.407+05:30  INFO 5136 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T18:19:41.519+05:30  INFO 5136 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T18:19:41.609+05:30  INFO 5136 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T18:19:42.179+05:30  INFO 5136 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T18:19:42.249+05:30  INFO 5136 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T18:19:43.108+05:30  INFO 5136 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b00d59
+2025-11-02T18:19:43.113+05:30  INFO 5136 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T18:19:43.244+05:30  WARN 5136 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T18:19:43.309+05:30  INFO 5136 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T18:19:45.325+05:30  INFO 5136 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T18:19:45.445+05:30  INFO 5136 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:19:46.654+05:30  WARN 5136 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T18:19:47.364+05:30  INFO 5136 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T18:19:47.368+05:30  INFO 5136 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T18:19:47.369+05:30  INFO 5136 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T18:19:47.370+05:30  INFO 5136 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T18:19:47.370+05:30  INFO 5136 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T18:19:47.370+05:30  INFO 5136 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T18:19:47.371+05:30  INFO 5136 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T18:19:47.371+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:19:47.371+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:19:47.372+05:30  INFO 5136 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T18:19:47.389+05:30  INFO 5136 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 11.532 seconds (process running for 13.814)
+2025-11-02T18:19:52.078+05:30  INFO 5136 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T18:19:52.079+05:30  INFO 5136 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T18:19:52.081+05:30  INFO 5136 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-02T18:19:53.056+05:30 DEBUG 5136 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : select next_val as id_val from transaction_seq for update
+2025-11-02T18:19:53.066+05:30 DEBUG 5136 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : update transaction_seq set next_val= ? where next_val=?
+2025-11-02T18:19:53.218+05:30 DEBUG 5136 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:19:54.588+05:30  WARN 5136 --- [transaction-api] [http-nio-8084-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1406, SQLState: 22001
+2025-11-02T18:19:54.588+05:30 ERROR 5136 --- [transaction-api] [http-nio-8084-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : Data truncation: Data too long for column 'from_ifsc_code' at row 1
+2025-11-02T18:19:54.619+05:30 ERROR 5136 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Data truncation: Data too long for column 'from_ifsc_code' at row 1] [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]; SQL [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]] with root cause
+
+com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Data too long for column 'from_ifsc_code' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:96) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-6.3.3.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-6.3.3.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:563) ~[spring-orm-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:165) ~[spring-data-jpa-3.5.5.jar:3.5.5]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223) ~[spring-aop-6.2.12.jar:6.2.12]
+	at jdk.proxy2/jdk.proxy2.$Proxy119.save(Unknown Source) ~[na:na]
+	at com.bank.transaction.service.TransactionService.makeTransaction(TransactionService.java:67) ~[classes/:na]
+	at com.bank.transaction.controller.TransactionController.createTransaction(TransactionController.java:22) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-11-02T18:21:40.192+05:30  INFO 5136 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T18:21:40.198+05:30  INFO 5136 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T18:21:40.223+05:30  INFO 5136 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T18:21:42.339+05:30  INFO 5136 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:21:42.345+05:30  INFO 5136 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T18:21:42.379+05:30  INFO 5136 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T18:26:15.931+05:30  INFO 5092 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 5092 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T18:26:15.936+05:30  INFO 5092 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T18:26:17.467+05:30  INFO 5092 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T18:26:17.852+05:30  INFO 5092 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 366 ms. Found 1 JPA repository interface.
+2025-11-02T18:26:19.049+05:30  INFO 5092 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T18:26:19.051+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:26:19.055+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:26:19.055+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:26:19.057+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:26:19.058+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T18:26:19.058+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T18:26:19.059+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:26:19.059+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:26:19.625+05:30  INFO 5092 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T18:26:19.651+05:30  INFO 5092 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T18:26:19.651+05:30  INFO 5092 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T18:26:19.779+05:30  INFO 5092 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T18:26:19.781+05:30  INFO 5092 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3727 ms
+2025-11-02T18:26:19.918+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T18:26:19.932+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T18:26:19.935+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T18:26:20.219+05:30  INFO 5092 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T18:26:20.333+05:30  INFO 5092 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T18:26:20.406+05:30  INFO 5092 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T18:26:20.977+05:30  INFO 5092 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T18:26:21.052+05:30  INFO 5092 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T18:26:21.926+05:30  INFO 5092 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@644b68ad
+2025-11-02T18:26:21.930+05:30  INFO 5092 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T18:26:22.061+05:30  WARN 5092 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T18:26:22.097+05:30  INFO 5092 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T18:26:24.256+05:30  INFO 5092 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T18:26:24.394+05:30 DEBUG 5092 --- [transaction-api] [main] org.hibernate.SQL                        : create table transaction (id bigint not null, amount float(23) not null, failed_reason varchar(255), from_account_id varchar(12) not null, from_ifsc_code varchar(11) not null, message varchar(50), payment_status varchar(20), to_account_id varchar(12) not null, to_ifsc_code varchar(10) not null, transaction_id varchar(20) not null, primary key (id)) engine=InnoDB
+2025-11-02T18:26:24.450+05:30 DEBUG 5092 --- [transaction-api] [main] org.hibernate.SQL                        : create table transaction_seq (next_val bigint) engine=InnoDB
+2025-11-02T18:26:24.482+05:30 DEBUG 5092 --- [transaction-api] [main] org.hibernate.SQL                        : insert into transaction_seq values ( 1 )
+2025-11-02T18:26:24.492+05:30 DEBUG 5092 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction drop index UKnevcwmpu8hb3a1naph2fyvqyu
+2025-11-02T18:26:25.632+05:30 DEBUG 5092 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction add constraint UKnevcwmpu8hb3a1naph2fyvqyu unique (transaction_id)
+2025-11-02T18:26:25.661+05:30  INFO 5092 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:26:26.820+05:30  WARN 5092 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T18:26:27.382+05:30  INFO 5092 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T18:26:27.384+05:30  INFO 5092 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T18:26:27.386+05:30  INFO 5092 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T18:26:27.386+05:30  INFO 5092 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T18:26:27.387+05:30  INFO 5092 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T18:26:27.387+05:30  INFO 5092 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T18:26:27.387+05:30  INFO 5092 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T18:26:27.388+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:26:27.388+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:26:27.389+05:30  INFO 5092 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T18:26:27.401+05:30  INFO 5092 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 12.553 seconds (process running for 14.032)
+2025-11-02T18:26:37.718+05:30  INFO 5092 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T18:26:37.718+05:30  INFO 5092 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T18:26:37.721+05:30  INFO 5092 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-02T18:26:38.641+05:30 DEBUG 5092 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : select next_val as id_val from transaction_seq for update
+2025-11-02T18:26:38.647+05:30 DEBUG 5092 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : update transaction_seq set next_val= ? where next_val=?
+2025-11-02T18:26:38.721+05:30 DEBUG 5092 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:26:38.730+05:30  WARN 5092 --- [transaction-api] [http-nio-8084-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1406, SQLState: 22001
+2025-11-02T18:26:38.731+05:30 ERROR 5092 --- [transaction-api] [http-nio-8084-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : Data truncation: Data too long for column 'to_ifsc_code' at row 1
+2025-11-02T18:26:38.761+05:30 ERROR 5092 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Data truncation: Data too long for column 'to_ifsc_code' at row 1] [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]; SQL [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]] with root cause
+
+com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Data too long for column 'to_ifsc_code' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:96) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-6.3.3.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-6.3.3.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:563) ~[spring-orm-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:165) ~[spring-data-jpa-3.5.5.jar:3.5.5]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223) ~[spring-aop-6.2.12.jar:6.2.12]
+	at jdk.proxy2/jdk.proxy2.$Proxy119.save(Unknown Source) ~[na:na]
+	at com.bank.transaction.service.TransactionService.makeTransaction(TransactionService.java:67) ~[classes/:na]
+	at com.bank.transaction.controller.TransactionController.createTransaction(TransactionController.java:22) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-11-02T18:28:25.886+05:30  INFO 5092 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T18:28:25.889+05:30  INFO 5092 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T18:28:25.897+05:30  INFO 5092 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T18:28:27.984+05:30  INFO 5092 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:28:27.986+05:30  INFO 5092 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T18:28:27.995+05:30  INFO 5092 --- [transaction-api] [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T18:28:33.713+05:30  INFO 5104 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 5104 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T18:28:33.715+05:30  INFO 5104 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T18:28:34.441+05:30  INFO 5104 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T18:28:34.584+05:30  INFO 5104 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 134 ms. Found 1 JPA repository interface.
+2025-11-02T18:28:34.823+05:30  INFO 5104 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T18:28:34.824+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:28:34.826+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:28:34.826+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:28:34.827+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:28:34.827+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T18:28:34.827+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T18:28:34.828+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:28:34.828+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:28:35.111+05:30  INFO 5104 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T18:28:35.125+05:30  INFO 5104 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T18:28:35.125+05:30  INFO 5104 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T18:28:35.181+05:30  INFO 5104 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T18:28:35.181+05:30  INFO 5104 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1412 ms
+2025-11-02T18:28:35.254+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T18:28:35.261+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T18:28:35.263+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T18:28:35.379+05:30  INFO 5104 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T18:28:35.429+05:30  INFO 5104 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T18:28:35.463+05:30  INFO 5104 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T18:28:35.730+05:30  INFO 5104 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T18:28:35.766+05:30  INFO 5104 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T18:28:36.171+05:30  INFO 5104 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3d4818e8
+2025-11-02T18:28:36.173+05:30  INFO 5104 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T18:28:36.251+05:30  WARN 5104 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T18:28:36.271+05:30  INFO 5104 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T18:28:37.159+05:30  INFO 5104 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T18:28:37.218+05:30 DEBUG 5104 --- [transaction-api] [main] org.hibernate.SQL                        : alter table transaction modify column to_ifsc_code varchar(11) not null
+2025-11-02T18:28:37.233+05:30  INFO 5104 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:28:37.767+05:30  WARN 5104 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T18:28:38.076+05:30  INFO 5104 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:28:38.078+05:30  INFO 5104 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T18:28:38.086+05:30  INFO 5104 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 4.892 seconds (process running for 5.592)
+2025-11-02T18:28:47.438+05:30  INFO 5104 --- [transaction-api] [http-nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T18:28:47.439+05:30  INFO 5104 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T18:28:47.440+05:30  INFO 5104 --- [transaction-api] [http-nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-02T18:28:47.888+05:30 DEBUG 5104 --- [transaction-api] [http-nio-8084-exec-2] org.hibernate.SQL                        : select next_val as id_val from transaction_seq for update
+2025-11-02T18:28:47.891+05:30 DEBUG 5104 --- [transaction-api] [http-nio-8084-exec-2] org.hibernate.SQL                        : update transaction_seq set next_val= ? where next_val=?
+2025-11-02T18:28:47.925+05:30 DEBUG 5104 --- [transaction-api] [http-nio-8084-exec-2] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:28:48.397+05:30  WARN 5104 --- [transaction-api] [http-nio-8084-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1048, SQLState: 23000
+2025-11-02T18:28:48.397+05:30 ERROR 5104 --- [transaction-api] [http-nio-8084-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : Column 'transaction_id' cannot be null
+2025-11-02T18:28:48.413+05:30 ERROR 5104 --- [transaction-api] [http-nio-8084-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Column 'transaction_id' cannot be null] [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]; SQL [insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)]; constraint [null]] with root cause
+
+java.sql.SQLIntegrityConstraintViolationException: Column 'transaction_id' cannot be null
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084) ~[mysql-connector-j-9.4.0.jar:9.4.0]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-6.3.3.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-6.3.3.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101) ~[hibernate-core-6.6.33.Final.jar:6.6.33.Final]
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:563) ~[spring-orm-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138) ~[spring-tx-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:165) ~[spring-data-jpa-3.5.5.jar:3.5.5]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.12.jar:6.2.12]
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223) ~[spring-aop-6.2.12.jar:6.2.12]
+	at jdk.proxy2/jdk.proxy2.$Proxy119.save(Unknown Source) ~[na:na]
+	at com.bank.transaction.service.TransactionService.makeTransaction(TransactionService.java:67) ~[classes/:na]
+	at com.bank.transaction.controller.TransactionController.createTransaction(TransactionController.java:22) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-11-02T18:32:33.062+05:30  INFO 5104 --- [transaction-api] [RMI TCP Connection(13)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-11-02T18:32:33.065+05:30  INFO 5104 --- [transaction-api] [RMI TCP Connection(13)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-02T18:32:33.073+05:30  INFO 5104 --- [transaction-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-02T18:32:35.181+05:30  INFO 5104 --- [transaction-api] [RMI TCP Connection(13)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:32:35.184+05:30  INFO 5104 --- [transaction-api] [RMI TCP Connection(13)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-02T18:32:35.196+05:30  INFO 5104 --- [transaction-api] [RMI TCP Connection(13)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-02T18:32:40.628+05:30  INFO 17284 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Starting TransactionApplication using Java 21.0.8 with PID 17284 (D:\Project\eclipseWorkspace\transaction-api-v1\transaction\target\classes started by Amaan Diwan in D:\Project\eclipseWorkspace\transaction-api-v1\transaction)
+2025-11-02T18:32:40.631+05:30  INFO 17284 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T18:32:41.460+05:30  INFO 17284 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-02T18:32:41.614+05:30  INFO 17284 --- [transaction-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 135 ms. Found 1 JPA repository interface.
+2025-11-02T18:32:41.861+05:30  INFO 17284 --- [transaction-api] [main] ptablePropertiesBeanFactoryPostProcessor : Post-processing PropertySource instances
+2025-11-02T18:32:41.862+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:32:41.864+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:32:41.864+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:32:41.865+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:32:41.865+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper
+2025-11-02T18:32:41.865+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper
+2025-11-02T18:32:41.865+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:32:41.865+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource applicationInfo [org.springframework.boot.ApplicationInfoPropertySource] to EncryptableMapPropertySourceWrapper
+2025-11-02T18:32:42.163+05:30  INFO 17284 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-02T18:32:42.177+05:30  INFO 17284 --- [transaction-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T18:32:42.178+05:30  INFO 17284 --- [transaction-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-02T18:32:42.242+05:30  INFO 17284 --- [transaction-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T18:32:42.242+05:30  INFO 17284 --- [transaction-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1555 ms
+2025-11-02T18:32:42.308+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.filter.DefaultLazyPropertyFilter   : Property Filter custom Bean not found with name 'encryptablePropertyFilter'. Initializing Default Property Filter
+2025-11-02T18:32:42.315+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.r.DefaultLazyPropertyResolver      : Property Resolver custom Bean not found with name 'encryptablePropertyResolver'. Initializing Default Property Resolver
+2025-11-02T18:32:42.317+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.d.DefaultLazyPropertyDetector      : Property Detector custom Bean not found with name 'encryptablePropertyDetector'. Initializing Default Property Detector
+2025-11-02T18:32:42.438+05:30  INFO 17284 --- [transaction-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-02T18:32:42.490+05:30  INFO 17284 --- [transaction-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-02T18:32:42.532+05:30  INFO 17284 --- [transaction-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-02T18:32:42.806+05:30  INFO 17284 --- [transaction-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-02T18:32:42.837+05:30  INFO 17284 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-02T18:32:43.204+05:30  INFO 17284 --- [transaction-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@38c55a8a
+2025-11-02T18:32:43.206+05:30  INFO 17284 --- [transaction-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-02T18:32:43.262+05:30  WARN 17284 --- [transaction-api] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-02T18:32:43.280+05:30  INFO 17284 --- [transaction-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-02T18:32:44.163+05:30  INFO 17284 --- [transaction-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-02T18:32:44.223+05:30  INFO 17284 --- [transaction-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-02T18:32:44.776+05:30  WARN 17284 --- [transaction-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-02T18:32:45.088+05:30  INFO 17284 --- [transaction-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-02T18:32:45.090+05:30  INFO 17284 --- [transaction-api] [main] u.j.c.RefreshScopeRefreshedEventListener : Refreshing cached encryptable property sources on ServletWebServerInitializedEvent
+2025-11-02T18:32:45.090+05:30  INFO 17284 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemProperties refreshed
+2025-11-02T18:32:45.090+05:30  INFO 17284 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source systemEnvironment refreshed
+2025-11-02T18:32:45.090+05:30  INFO 17284 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source random refreshed
+2025-11-02T18:32:45.091+05:30  INFO 17284 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source Config resource 'class path resource [application.yaml]' via location 'optional:classpath:/' refreshed
+2025-11-02T18:32:45.091+05:30  INFO 17284 --- [transaction-api] [main] CachingDelegateEncryptablePropertySource : Property Source applicationInfo refreshed
+2025-11-02T18:32:45.091+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource
+2025-11-02T18:32:45.091+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource
+2025-11-02T18:32:45.091+05:30  INFO 17284 --- [transaction-api] [main] c.u.j.EncryptablePropertySourceConverter : Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper
+2025-11-02T18:32:45.100+05:30  INFO 17284 --- [transaction-api] [main] c.b.transaction.TransactionApplication   : Started TransactionApplication in 4.997 seconds (process running for 5.678)
+2025-11-02T18:33:04.436+05:30  INFO 17284 --- [transaction-api] [http-nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T18:33:04.436+05:30  INFO 17284 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T18:33:04.437+05:30  INFO 17284 --- [transaction-api] [http-nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-02T18:33:04.880+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : select next_val as id_val from transaction_seq for update
+2025-11-02T18:33:04.887+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : update transaction_seq set next_val= ? where next_val=?
+2025-11-02T18:33:04.929+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-1] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:33:26.920+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-3] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:33:35.500+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-4] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:33:58.412+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-6] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:34:05.756+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-7] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
+2025-11-02T18:34:18.415+05:30 DEBUG 17284 --- [transaction-api] [http-nio-8084-exec-9] org.hibernate.SQL                        : insert into transaction (amount,failed_reason,from_account_id,from_ifsc_code,message,payment_status,to_account_id,to_ifsc_code,transaction_id,id) values (?,?,?,?,?,?,?,?,?,?)
