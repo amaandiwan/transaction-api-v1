@@ -14,6 +14,8 @@ import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
 import reactor.core.publisher.Mono;
+
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.util.Date;
@@ -299,6 +301,52 @@ public class TransactionService {
 			response.setTotalCount(0);
 			return response;
 		}
+	}
+
+	public TransactionListResponse getTransactionsByAccountIdForSingleDate(String accountId, Date date) {
+		logger.info("Fetching transactions for accountId={} on single date={}", accountId, date);
+
+		String effectiveAccountId = accountId;
+		if (accountId != null && accountId.matches("\\d+")) {
+			if (accountId.length() < 12) {
+				effectiveAccountId = String.format("%012d", Long.parseLong(accountId));
+				logger.info("Converted accountId to padded format: '{}'", effectiveAccountId);
+			}
+		}
+
+		LocalDate localDate = date.toInstant().atZone(ZoneId.systemDefault()).toLocalDate();
+		LocalDateTime startOfDay = localDate.atStartOfDay();
+		LocalDateTime endOfDay = startOfDay.plusDays(1).minusNanos(1);
+
+		logger.info("Query transactions from {} to {}", startOfDay, endOfDay);
+
+		List<TransactionEntity> entities = transactionRepository
+				.findByFromAccountIdAndInitiatedTimestampBetween(effectiveAccountId, startOfDay, endOfDay);
+
+		logger.info("Found {} transactions for accountId={} on date={}", entities.size(), effectiveAccountId, date);
+
+		List<TransactionResponse> dtos = entities.stream().map(entity -> {
+			TransactionResponse dto = new TransactionResponse();
+			dto.setTransactionId(entity.getTransactionId());
+			dto.setFromAccountId(entity.getFromAccountId());
+			dto.setFromIfscCode(entity.getFromIfscCode());
+			dto.setToAccountId(entity.getToAccountId());
+			dto.setToIfscCode(entity.getToIfscCode());
+			dto.setAmount(entity.getAmount());
+			dto.setMessage(entity.getMessage());
+			dto.setPaymentStatus(entity.getPaymentStatus());
+			dto.setTransactionType(entity.getTransactionType());
+			dto.setInitiatedTimestamp(entity.getInitiatedTimestamp());
+			dto.setLastUpdatedTimestamp(entity.getLastUpdatedTimestamp());
+			dto.setFailedReason(entity.getFailedReason());
+			return dto;
+		}).toList();
+
+		TransactionListResponse response = new TransactionListResponse();
+		response.setTransactions(dtos);
+		response.setTotalCount(dtos.size());
+
+		return response;
 	}
 
 	public TransactionEntity createTransaction(TransactionEntity transaction) {
