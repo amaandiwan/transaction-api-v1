@@ -188,65 +188,118 @@ public class TransactionService {
 			Date tillDate) {
 		logger.info("Fetching transactions with accountId={} fromDate={} tillDate={}", accountId, fromDate, tillDate);
 
-		LocalDateTime fromTimestamp = fromDate.toInstant().atZone(ZoneId.systemDefault()).toLocalDateTime();
-		LocalDateTime toTimestamp = tillDate.toInstant().atZone(ZoneId.systemDefault()).toLocalDateTime();
+		String effectiveAccountId = accountId;
+		if (accountId != null && accountId.matches("\\d+")) {
+			if (accountId.length() < 12) {
+				effectiveAccountId = String.format("%012d", Long.parseLong(accountId));
+				logger.info("Converted accountId to padded format: '{}'", effectiveAccountId);
+			}
+		}
 
-		logger.info("Converted timestamps to fromTimestamp={} toTimestamp={}", fromTimestamp, toTimestamp);
-		logger.info("Executing query: findByFromAccountIdAndInitiatedTimestampBetween({}, {}, {})", accountId,
-				fromTimestamp, toTimestamp);
+		try {
+			LocalDateTime fromTimestamp = fromDate.toInstant().atZone(ZoneId.systemDefault()).toLocalDateTime();
+			LocalDateTime toTimestamp = tillDate.toInstant().atZone(ZoneId.systemDefault()).toLocalDateTime();
 
-		List<TransactionEntity> entities = transactionRepository
-				.findByFromAccountIdAndInitiatedTimestampBetween(accountId, fromTimestamp, toTimestamp);
+			logger.info("Converted timestamps to fromTimestamp={} toTimestamp={}", fromTimestamp, toTimestamp);
 
-		logger.info("Fetched {} transactions for accountId={} in given date range", entities.size(), accountId);
+			List<TransactionEntity> entities = transactionRepository
+					.findByFromAccountIdAndInitiatedTimestampBetween(effectiveAccountId, fromTimestamp, toTimestamp);
 
-		List<TransactionResponse> dtos = entities.stream().map(entity -> {
-			TransactionResponse dto = new TransactionResponse();
-			dto.setTransactionId(entity.getTransactionId());
-			dto.setFromAccountId(entity.getFromAccountId());
-			dto.setFromIfscCode(entity.getFromIfscCode());
-			dto.setToAccountId(entity.getToAccountId());
-			dto.setToIfscCode(entity.getToIfscCode());
-			dto.setAmount(entity.getAmount());
-			dto.setMessage(entity.getMessage());
-			dto.setPaymentStatus(entity.getPaymentStatus());
-			dto.setTransactionType(entity.getTransactionType());
-			dto.setInitiatedTimestamp(entity.getInitiatedTimestamp());
-			dto.setLastUpdatedTimestamp(entity.getLastUpdatedTimestamp());
-			dto.setFailedReason(entity.getFailedReason());
-			return dto;
-		}).toList();
+			logger.info("Fetched {} transactions for accountId={} in given date range", entities.size(),
+					effectiveAccountId);
 
-		TransactionListResponse response = new TransactionListResponse();
-		response.setTransactions(dtos);
-		return response;
+			List<TransactionResponse> dtos = entities.stream().map(entity -> {
+				TransactionResponse dto = new TransactionResponse();
+				dto.setTransactionId(entity.getTransactionId());
+				dto.setFromAccountId(entity.getFromAccountId());
+				dto.setFromIfscCode(entity.getFromIfscCode());
+				dto.setToAccountId(entity.getToAccountId());
+				dto.setToIfscCode(entity.getToIfscCode());
+				dto.setAmount(entity.getAmount());
+				dto.setMessage(entity.getMessage());
+				dto.setPaymentStatus(entity.getPaymentStatus());
+				dto.setTransactionType(entity.getTransactionType());
+				dto.setInitiatedTimestamp(entity.getInitiatedTimestamp());
+				dto.setLastUpdatedTimestamp(entity.getLastUpdatedTimestamp());
+				dto.setFailedReason(entity.getFailedReason());
+				return dto;
+			}).toList();
+
+			int totalCount = dtos.size();
+			logger.info("Returning {} transactions in response DTO for fromAccountId='{}'", totalCount,
+					effectiveAccountId);
+
+			TransactionListResponse response = new TransactionListResponse();
+			response.setTransactions(dtos);
+			response.setTotalCount(totalCount);
+			return response;
+
+		} catch (Exception ex) {
+			logger.error("Exception while fetching transactions for accountId='{}' in date range: {}",
+					effectiveAccountId, ex.getMessage(), ex);
+			TransactionListResponse response = new TransactionListResponse();
+			response.setTransactions(List.of());
+			response.setTotalCount(0);
+			return response;
+		}
 	}
 
 	public TransactionListResponse getTransactionsByAccountId(String accountId) {
-	    List<TransactionEntity> entities = transactionRepository.findByFromAccountId(accountId);
+		logger.info("Received request to fetch transactions for fromAccountId='{}'", accountId);
 
-	    List<TransactionResponse> dtos = entities.stream().map(entity -> {
-	        TransactionResponse dto = new TransactionResponse();
-	        dto.setTransactionId(entity.getTransactionId());
-	        dto.setFromAccountId(entity.getFromAccountId());
-	        dto.setFromIfscCode(entity.getFromIfscCode());
-	        dto.setToAccountId(entity.getToAccountId());
-	        dto.setToIfscCode(entity.getToIfscCode());
-	        dto.setAmount(entity.getAmount());
-	        dto.setMessage(entity.getMessage());
-	        dto.setPaymentStatus(entity.getPaymentStatus());
-	        dto.setTransactionType(entity.getTransactionType());
-	        dto.setInitiatedTimestamp(entity.getInitiatedTimestamp());
-	        dto.setLastUpdatedTimestamp(entity.getLastUpdatedTimestamp());
-	        dto.setFailedReason(entity.getFailedReason());
-	        return dto;
-	    }).toList();
+		String effectiveAccountId = accountId;
+		if (accountId != null && accountId.matches("\\d+")) {
+			if (accountId.length() < 12) {
+				effectiveAccountId = String.format("%012d", Long.parseLong(accountId));
+				logger.info("Converted accountId to padded format: '{}'", effectiveAccountId);
+			}
+		}
 
-	    TransactionListResponse response = new TransactionListResponse();
-	    response.setTransactions(dtos);
-	    return response;
+		try {
+			List<TransactionEntity> entities = transactionRepository.findByFromAccountId(effectiveAccountId);
+			logger.info("Query returned {} transactions for fromAccountId='{}'", entities.size(), effectiveAccountId);
+
+			if (entities.isEmpty()) {
+				logger.warn("No transactions found in database for fromAccountId='{}'", effectiveAccountId);
+			} else {
+				entities.forEach(e -> logger.debug("Transaction found: id={}, transactionId={}, amount={}", e.getId(),
+						e.getTransactionId(), e.getAmount()));
+			}
+
+			List<TransactionResponse> dtos = entities.stream().map(entity -> {
+				TransactionResponse dto = new TransactionResponse();
+				dto.setTransactionId(entity.getTransactionId());
+				dto.setFromAccountId(entity.getFromAccountId());
+				dto.setFromIfscCode(entity.getFromIfscCode());
+				dto.setToAccountId(entity.getToAccountId());
+				dto.setToIfscCode(entity.getToIfscCode());
+				dto.setAmount(entity.getAmount());
+				dto.setMessage(entity.getMessage());
+				dto.setPaymentStatus(entity.getPaymentStatus());
+				dto.setTransactionType(entity.getTransactionType());
+				dto.setInitiatedTimestamp(entity.getInitiatedTimestamp());
+				dto.setLastUpdatedTimestamp(entity.getLastUpdatedTimestamp());
+				dto.setFailedReason(entity.getFailedReason());
+				return dto;
+			}).toList();
+
+			int totalCount = dtos.size();
+			logger.info("Returning {} transactions in response DTO for fromAccountId='{}'", totalCount,
+					effectiveAccountId);
+
+			TransactionListResponse response = new TransactionListResponse();
+			response.setTransactions(dtos);
+			response.setTotalCount(totalCount); // set count field
+			return response;
+		} catch (Exception ex) {
+			logger.error("Exception while fetching transactions for fromAccountId='{}': {}", effectiveAccountId,
+					ex.getMessage(), ex);
+			TransactionListResponse response = new TransactionListResponse();
+			response.setTransactions(List.of());
+			response.setTotalCount(0);
+			return response;
+		}
 	}
-
 
 	public TransactionEntity createTransaction(TransactionEntity transaction) {
 		Long maxNumeric = transactionRepository.findMaxTransactionNumericPart();
